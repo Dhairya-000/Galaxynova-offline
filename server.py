@@ -45,7 +45,7 @@ OPENROUTER_APP_NAME = os.getenv("OPENROUTER_APP_NAME", "Galaxy Nova AI")
 # Offline / Local Backup Provider: Ollama (runs locally on your PC)
 USE_LOCAL_OLLAMA = os.getenv("USE_LOCAL_OLLAMA", "true").lower() == "true"
 OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434/v1/chat/completions")
-OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "llama3.2:1b")
+OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "smollm2:135m")
 
 DATABASE_FILE = BASE_DIR / "training_data.json"
 MAX_RETRIES_PER_KEY = 2
